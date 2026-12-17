@@ -1,0 +1,45 @@
+activity_id,lead_id,activity_type,activity_date,reject_reason,original_lead_id
+A00586,L0145,web_visit,2026-11-15,Duplicate activity ID,
+A00646,L0162,meeting,2026-10-06,Duplicate activity ID,
+A00816,L0210,call,2026-05-14,Duplicate activity ID,
+A00791,L0205,demo_request,06-Nov-2026,Duplicate activity ID,
+A00725,L0185,web_visit,2026-11-15,Duplicate activity ID,
+A00317,L0081,demo_request,2026-11-15,Duplicate activity ID,
+A00948,,web_visit,2026-10-23,Lead ID not found,L7771
+A00949,,web_visit,2026-11-11,Lead ID not found,L7772
+A00950,,web_visit,2026-10-30,Lead ID not found,L7773
+A00951,,web_visit,2026-10-22,Lead ID not found,L7774
+A00952,,web_visit,2026-11-01,Lead ID not found,L7775
+A00953,,web_visit,2026-10-23,Lead ID not found,L7776
+A00045,L0016,call,2026-12-11 00:00:00,Future activity date,L0016
+A00067,L0023,web_visit,2026-12-10 00:00:00,Future activity date,L0023
+A00084,L0026,email_open,2026-12-10 00:00:00,Future activity date,L0026
+A00092,L0031,meeting,2026-12-09 00:00:00,Future activity date,L0031
+A00103,L0033,web_visit,2026-12-11 00:00:00,Future activity date,L0033
+A00220,L0060,email_open,2026-12-10 00:00:00,Future activity date,L0060
+A00234,L0063,call,2026-12-11 00:00:00,Future activity date,L0063
+A00291,L0076,web_visit,2026-12-10 00:00:00,Future activity date,L0076
+A00307,L0079,web_visit,2026-12-11 00:00:00,Future activity date,L0079
+A00323,L0081,web_visit,2026-12-11 00:00:00,Future activity date,L0081
+A00339,L0083,call,2026-12-11 00:00:00,Future activity date,L0083
+A00355,L0088,call,2026-12-10 00:00:00,Future activity date,L0088
+A00512,L0126,form_submit,2026-12-10 00:00:00,Future activity date,L0126
+A00582,L0145,demo_request,2026-12-11 00:00:00,Future activity date,L0145
+A00600,L0150,web_visit,2026-12-11 00:00:00,Future activity date,L0150
+A00605,L0150,email_open,2026-12-10 00:00:00,Future activity date,L0150
+A00630,L0157,form_submit,2026-12-11 00:00:00,Future activity date,L0157
+A00640,L0158,call,2026-12-11 00:00:00,Future activity date,L0158
+A00647,L0162,web_visit,2026-12-08 00:00:00,Future activity date,L0162
+A00705,L0180,web_visit,2026-12-10 00:00:00,Future activity date,L0180
+A00726,L0186,form_submit,2026-12-11 00:00:00,Future activity date,L0186
+A00748,L0191,form_submit,2026-12-10 00:00:00,Future activity date,L0191
+A00758,L0192,web_visit,2026-12-11 00:00:00,Future activity date,L0192
+A00772,L0196,web_visit,2026-12-10 00:00:00,Future activity date,L0196
+A00780,L0199,meeting,2026-12-05 00:00:00,Future activity date,L0199
+A00841,L0214,web_visit,2026-12-10 00:00:00,Future activity date,L0214
+A00849,L0217,form_submit,2026-12-11 00:00:00,Future activity date,L0217
+A00875,L0223,form_submit,2026-12-11 00:00:00,Future activity date,L0223
+A00914,L0239,meeting,2026-12-10 00:00:00,Future activity date,L0239
+A00954,L0189,demo_request,2026-12-23 00:00:00,Future activity date,L0189
+A00956,L0166,demo_request,2026-12-18 00:00:00,Future activity date,L0166
+A00957,L0023,demo_request,2026-11-26 00:00:00,Future activity date,L0023

@@ -1,0 +1,8 @@
+lead_id,first_name,last_name,email,phone,company,industry,company_size,country,lead_status,source,created_date,owner,lead_score,lifecycle_stage,assigned_team,priority,reason
+L0025,Zara,Walker,zara.walker@zen-labs-30.example.com,,Zen Labs 30,Retail,650.0,Usa,Lost,Partner,2025-02-11,k.dsouza,2,Win-back,Win-back,Medium,Lead or opportunity was previously lost
+L0061,Emma,Singh,emma.singh@cedar-works-49.example.com,8995559835.0,Cedar Works 49,Financial Services,400.0,In,Lost,Webinar,2025-06-11,s.ali,3,Win-back,Win-back,Medium,Lead or opportunity was previously lost
+L0072,Hana,Fox,hana.fox@summit-works-14.example.com,,Summit Works 14,Retail,40.0,Us,Lost,Paid Search,2026-02-18,s.ali,16,Win-back,Win-back,Medium,Lead or opportunity was previously lost
+L0110,Maya,Garcia,maya.garcia@blue-logistics-89.example.com,919865938669.0,Blue Logistics 89,Retail,25.0,India,Lost,Webinar,2025-08-18,,13,Win-back,Win-back,Medium,Lead or opportunity was previously lost
+L0134,Hana,Patel,hana.patel@bright-works-57.example.com,,Bright Works 57,Manufacturing,12.0,Germany,Lost,Trade Show,2025-08-16,k.dsouza,18,Win-back,Win-back,Medium,Lead or opportunity was previously lost
+L0183,Emma,Fox,emma.fox@nova-finance-35.example.com,,Nova Finance 35,Education,150.0,United States,Lost,Partner,2025-08-29,,14,Win-back,Win-back,Medium,Lead or opportunity was previously lost
+L0221,Noah,Rossi,noah.rossi@bright-mobility-42.example.com,,Bright Mobility 42,Retail,150.0,Uae,Lost,Webinar,2026-07-29,a.rao,1,Win-back,Win-back,Medium,Lead or opportunity was previously lost

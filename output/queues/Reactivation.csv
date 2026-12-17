@@ -1,0 +1,12 @@
+lead_id,first_name,last_name,email,phone,company,industry,company_size,country,lead_status,source,created_date,owner,lead_score,lifecycle_stage,assigned_team,priority,reason
+L0034,Sofia,Iyer,sofia.iyer@zen-works-68.example.com,919816095815.0,Zen Works 68,Financial Services,,United States,Disqualified,Outbound,2026-05-30,m.chen,13,Disqualified,Reactivation,Low,Lead status is Disqualified
+L0087,Sofia,Roy,sofia.roy@north-retail-95.example.com,2455551201.0,North Retail 95,Financial Services,,United Kingdom,Disqualified,Webinar,2026-09-05,a.rao,5,Disqualified,Reactivation,Low,Lead status is Disqualified
+L0097,Liam,Müller,liam.muller@orbit-logistics-34.example.com,,Orbit Logistics 34,Software,80.0,India,Disqualified,Website,2026-01-23,s.ali,4,Disqualified,Reactivation,Low,Lead status is Disqualified
+L0099,Priya,Mehta,priya.mehta@north-logistics-51.example.com,919883774469.0,North Logistics 51,Retail,3000.0,In,Disqualified,Referral,2025-04-09,,5,Disqualified,Reactivation,Low,Lead status is Disqualified
+L0151,Dev,Nguyen,dev.nguyen@pioneer-studio-54.example.com,,Pioneer Studio 54,Retail,25.0,In,Disqualified,Webinar,2026-08-05,,14,Disqualified,Reactivation,Low,Lead status is Disqualified
+L0199,Isha,Fox,isha.fox@bright-studio-37.example.com,9255553514.0,Bright Studio 37,Software,40.0,Us,Disqualified,Trade Show,2026-05-06,s.ali,5,Disqualified,Reactivation,Low,Lead status is Disqualified
+L0201,Liam,Kapoor,liam.kapoor@cedar-retail-63.example.com,919890956358.0,Cedar Retail 63,Financial Services,250.0,United Kingdom,Disqualified,Webinar,2025-07-08,s.ali,13,Disqualified,Reactivation,Low,Lead status is Disqualified
+L0210,Emma,Brown,emma.brown@north-works-87.example.com,919834064874.0,North Works 87,Manufacturing,250.0,In,Disqualified,Website,2026-05-27,s.ali,14,Disqualified,Reactivation,Low,Lead status is Disqualified
+L0215,Dev,Garcia,dev.garcia@zen-finance-35.example.com,,Zen Finance 35,Software,25.0,Usa,Disqualified,Trade Show,2026-08-03,s.ali,8,Disqualified,Reactivation,Low,Lead status is Disqualified
+L0216,Nina,Brown,nina.brown@orbit-systems-82.example.com,919892466364.0,Orbit Systems 82,Financial Services,1200.0,Uk,Disqualified,Webinar,2026-07-04,k.dsouza,9,Disqualified,Reactivation,Low,Lead status is Disqualified
+L0230,Kabir,Das,kabir.das@zen-systems-44.example.com,,Zen Systems 44,Software,40.0,United Kingdom,Disqualified,Trade Show,2026-07-30,a.rao,5,Disqualified,Reactivation,Low,Lead status is Disqualified

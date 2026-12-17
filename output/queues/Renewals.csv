@@ -1,0 +1,6 @@
+lead_id,first_name,last_name,email,phone,company,industry,company_size,country,lead_status,source,created_date,owner,lead_score,lifecycle_stage,assigned_team,priority,reason
+L0065,Noah,Brown,noah.brown@apex-retail-49.example.com,,Apex Retail 49,Retail,3000.0,Uk,Converted,Paid Search,2026-06-23,,2,Renewal,Renewals,High,Contract ends within the next 30 days
+L0066,Zara,Smith,zara.smith@bright-logistics-28.example.com,,Bright Logistics 28,Software,1200.0,India,Converted,Trade Show,2025-09-12,s.ali,12,Renewal,Renewals,High,Contract ends within the next 30 days
+L0093,Kabir,Patel,kabir.patel@bright-mobility-56.example.com,,Bright Mobility 56,Healthcare,400.0,India,Converted,Referral,2026-04-27,s.ali,23,Renewal,Renewals,High,Contract ends within the next 30 days
+L0121,Omar,Singh,omar.singh@nova-retail-97.example.com,919881202356.0,Nova Retail 97,Retail,3000.0,United States,Converted,Partner,2025-07-11,,8,Renewal,Renewals,High,Contract ends within the next 30 days
+L0174,Omar,Rossi,omar.rossi@bright-systems-74.example.com,,Bright Systems 74,Software,80.0,India,Converted,Website,2026-01-19,,13,Renewal,Renewals,High,Contract ends within the next 30 days

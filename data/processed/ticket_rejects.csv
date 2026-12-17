@@ -1,0 +1,2 @@
+ticket_id,lead_id,opened_date,status,severity,reject_reason,original_lead_id
+T00082,,2026-11-12,Open,High,Lead ID not found,L7773

@@ -1,0 +1,3 @@
+order_id,lead_id,order_date,amount,contract_end_date,reject_reason,original_lead_id
+O00067,,2026-09-28,9000,2027-09-12,Lead ID not found,L7771
+O00068,,2026-10-12,"$9,000",2027-09-12,Lead ID not found,L7772

@@ -1,0 +1,8 @@
+lead_id,first_name,last_name,email,phone,company,industry,company_size,country,lead_status,source,created_date,owner,lead_score,lifecycle_stage,assigned_team,priority,reason
+L0001,Emma,Roy,emma.roy@zen-studio-41.example.com,8855556147.0,Zen Studio 41,Healthcare,150.0,Usa,Converted,Paid Search,2026-09-04,a.rao,10,Onboarding,Customer Success,High,Customer placed an order within the last 30 days
+L0015,Kabir,Roy,kabir.roy@zen-foods-44.example.com,,Zen Foods 44,Financial Services,12.0,Us,Converted,Referral,2025-11-16,,16,Onboarding,Customer Success,High,Customer placed an order within the last 30 days
+L0038,Noah,Singh,noah.singh@nova-foods-17.example.com,,Nova Foods 17,Education,3000.0,Germany,Converted,Website,2025-10-22,,19,Onboarding,Customer Success,High,Customer placed an order within the last 30 days
+L0049,Priya,Smith,priya.smith@nova-retail-82.example.com,919846836194.0,Nova Retail 82,Healthcare,1200.0,Uae,Converted,Trade Show,2026-01-07,k.dsouza,11,Onboarding,Customer Success,High,Customer placed an order within the last 30 days
+L0062,Maya,Costa,maya.costa@zen-logistics-31.example.com,,Zen Logistics 31,Education,80.0,India,Converted,Webinar,2025-03-09,a.rao,8,Onboarding,Customer Success,High,Customer placed an order within the last 30 days
+L0106,Priya,Rossi,priya.rossi@cedar-foods-50.example.com,,Cedar Foods 50,Healthcare,12.0,Germany,Converted,Partner,2025-08-12,s.ali,15,Onboarding,Customer Success,High,Customer placed an order within the last 30 days
+L0162,Rohan,Walker,rohan.walker@orbit-labs-21.example.com,919840369856.0,Orbit Labs 21,Retail,80.0,United States,Converted,Partner,2025-10-09,k.dsouza,11,Onboarding,Customer Success,High,Customer placed an order within the last 30 days
