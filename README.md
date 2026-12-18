@@ -193,10 +193,10 @@ Windows Task Scheduler is configured to execute the pipeline nightly.
 
 ## Future Improvements
 
-- Incremental data loading.
-- Historical lifecycle snapshots.
-- Configurable lifecycle rules and scoring weights.
-- Improved country standardization.
-- Enhanced pipeline monitoring and alerting.
-- More comprehensive automated tests.
+- **Databricks Integration:** Migrate the existing Pandas-based ETL pipeline to Databricks using PySpark to support distributed data processing and larger CRM datasets.
+- **Delta Lake:** Implement Delta tables for reliable storage, schema enforcement, and data versioning.
+- **Medallion Architecture:** Organize data into Bronze (raw), Silver (cleaned), and Gold (classified leads and analytics) layers.
+- **Databricks Workflows:** Automate and schedule ETL jobs using Databricks Workflows.
+- **Incremental Processing:** Process only newly added or modified CRM records instead of reprocessing all datasets during every run.
+- **Data Quality Monitoring:** Introduce data quality checks and pipeline monitoring to detect invalid records and failed executions.
 
